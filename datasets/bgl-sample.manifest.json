@@ -1,0 +1,9 @@
+{
+  "name": "Loghub BGL 2k sample",
+  "url": "https://raw.githubusercontent.com/logpai/loghub/master/BGL/BGL_2k.log",
+  "sha256": "2a819ea540909db682005c9cf948387a40729b5c2e9f19d430e29ce704825496",
+  "records": 2000,
+  "local_path": "datasets/raw/bgl/BGL_2k.log",
+  "upstream": "https://github.com/logpai/loghub",
+  "purpose": "Parser/transport validation, not a training or evaluation split"
+}

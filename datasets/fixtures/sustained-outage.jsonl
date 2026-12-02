@@ -1,0 +1,80 @@
+{"event_time": "2020-01-01T00:00:00Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:01Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:02Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:03Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:04Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:05Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:06Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:07Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:08Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:09Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:10Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:11Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:12Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:13Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:14Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:15Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:16Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:17Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:18Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:19Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:20Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:21Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:22Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:23Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:24Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:25Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:26Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:27Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:28Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:29Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:30Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:31Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:32Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:33Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:34Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:35Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:36Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:37Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:38Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:39Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Request completed successfully"}
+{"event_time": "2020-01-01T00:00:40Z", "host": "db-01", "service": "database", "severity": "ERROR", "message": "Database listener stopped: storage device unavailable"}
+{"event_time": "2020-01-01T00:00:41Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:42Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:43Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:44Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:45Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:46Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:47Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:48Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:49Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:50Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:51Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:52Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:53Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:54Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:55Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:56Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:00:57Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:58Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:00:59Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:00Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:01Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:02Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:03Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:04Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:05Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:06Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:07Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:08Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:09Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:10Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:11Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:12Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:13Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:14Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Database connection refused at db-01:5432"}
+{"event_time": "2020-01-01T00:01:15Z", "host": "app-01", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:16Z", "host": "app-02", "service": "checkout", "severity": "ERROR", "message": "Request failed: database dependency unavailable"}
+{"event_time": "2020-01-01T00:01:17Z", "host": "app-01", "service": "checkout", "severity": "WARN", "message": "Connection retry budget exhausted"}
+{"event_time": "2020-01-01T00:01:18Z", "host": "db-01", "service": "database", "severity": "INFO", "message": "Storage device available; database listener started"}
+{"event_time": "2020-01-01T00:01:19Z", "host": "app-01", "service": "checkout", "severity": "INFO", "message": "Database connection restored"}
