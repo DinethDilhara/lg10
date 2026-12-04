@@ -1,0 +1,17 @@
+[project]
+name = "lgten-anomaly-detection"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "scikit-learn==1.6.1",
+  "numpy==2.2.4",
+  "joblib==1.4.2",
+  "confluent-kafka==2.8.2",
+  "psycopg[binary]==3.2.6",
+  "jsonschema[format]==4.23.0",
+]
+[dependency-groups]
+dev = ["pytest==8.3.5"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
