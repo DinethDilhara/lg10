@@ -1,0 +1,10 @@
+[project]
+name = "lgten-api"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["fastapi==0.165.0", "uvicorn==0.54.0", "psycopg[binary]==3.2.6", "httpx==0.28.1", "jsonschema[format]==4.23.0", "pydantic==2.14.4"]
+[dependency-groups]
+dev = ["pytest==8.3.5"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
