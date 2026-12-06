@@ -1,0 +1,17 @@
+{
+  "fixture": "controlled-incident.jsonl",
+  "normal_lines": [
+    1,
+    40
+  ],
+  "incident_lines": [
+    41,
+    46
+  ],
+  "recovery_lines": [
+    47,
+    48
+  ],
+  "known_cause": "Controlled fixture: storage unavailability stopped database listener; application connection errors are downstream symptoms.",
+  "note": "Synthetic evaluation answer only, never mounted into ingestion services."
+}

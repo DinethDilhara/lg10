@@ -1,0 +1,25 @@
+{
+  "purpose": "Transport and inference demo, not research evaluation",
+  "training_generator": "services/anomaly-detection/detector/training_data.py",
+  "training_seed": 20261125,
+  "training_source": "training-normal-v1",
+  "normal_training_windows": 256,
+  "normal_records_per_window": [
+    20,
+    60
+  ],
+  "normal_transient_errors_per_window": [
+    0,
+    2
+  ],
+  "window_seconds": 10,
+  "model": "IsolationForest",
+  "model_seed": 42,
+  "n_estimators": 200,
+  "max_samples": 128,
+  "threshold": "strictly greater than 99th percentile of normal training scores",
+  "score": "negative score_samples",
+  "test_fixture": "datasets/fixtures/sustained-outage.jsonl",
+  "separation": "Training generator never reads test fixture, BGL labels or evaluation answer key",
+  "original_fixture_outcome": "48-record controlled incident below fixed threshold; sustained-outage fixture added without retraining or threshold changes"
+}

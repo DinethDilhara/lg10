@@ -1,0 +1,17 @@
+{
+  "fixture": "sustained-outage.jsonl",
+  "normal_lines": [
+    1,
+    40
+  ],
+  "incident_lines": [
+    41,
+    78
+  ],
+  "recovery_lines": [
+    79,
+    80
+  ],
+  "known_cause": "Synthetic storage unavailability stopped database listener, followed by repeated downstream checkout failures.",
+  "purpose": "A stronger demo after original 48-record incident remained below the normal-only threshold. Not independent evaluation."
+}
